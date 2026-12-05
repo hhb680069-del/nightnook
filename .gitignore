@@ -1,0 +1,5 @@
+# Local deployment helper and analysis artifacts are not part of the published app.
+*.zip
+/screenshots/
+.DS_Store
+Thumbs.db
